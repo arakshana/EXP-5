@@ -60,14 +60,12 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 ## CIRCUIT DIAGRAM
 
 ### A. Line regulation
-<img width="730" height="1600" alt="5-1" src="https://github.com/user-attachments/assets/390c5b15-0dcb-4ad7-bfe4-0d43684f61f0" />
-
+<img width="1600" height="579" alt="image" src="https://github.com/user-attachments/assets/954e820e-54bc-4f21-b511-6a2b26943b33" />
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
-
-<img width="899" height="1599" alt="5-2" src="https://github.com/user-attachments/assets/a1844607-1f29-4926-92f1-6be19de7105e" />
+<img width="1600" height="577" alt="image" src="https://github.com/user-attachments/assets/cc03e5b3-dace-49e2-942d-fc00c1f4b1c6" />
 
 
 **Figure 2:** Zener voltage regulator – load regulation
@@ -91,11 +89,12 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 ## TABULATION
 
 ### A. Line regulation (RL = ________ Ω, constant)
-<img width="899" height="1599" alt="WhatsApp Image 2026-12-02 at 7 46 24 PM" src="https://github.com/user-attachments/assets/d724e0c5-99be-4d93-afc9-befe6121ae2c" />
+<img width="1600" height="786" alt="image" src="https://github.com/user-attachments/assets/4413e66e-796c-4732-ac6e-dd5468754d01" />
 
 
 ### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
-<img width="899" height="1599" alt="WhatsApp Image 2026-12-02 at 7 46 25 PM" src="https://github.com/user-attachments/assets/f9a33210-be45-4288-b9be-7f42f472164a" />
+<img width="1600" height="760" alt="image" src="https://github.com/user-attachments/assets/e248ac7a-0b29-4b4b-8676-616c8cf00e47" />
+
 
 
 ## FORMULAE
@@ -109,15 +108,14 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 ## MODEL GRAPH
 
 ### A. Line regulation (Vin vs Vo)
+<img width="1600" height="1152" alt="image" src="https://github.com/user-attachments/assets/dd778c3d-2423-4f51-b90d-aed3a306da7e" />
 
-<img width="899" height="1599" alt="5-3" src="https://github.com/user-attachments/assets/9a5d1a9a-6dd4-474d-9db2-e5966fa24327" />
 
 
 **Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
-
-<img width="899" height="1599" alt="5-4" src="https://github.com/user-attachments/assets/eb3055fa-227b-4652-8206-ae4704b462d1" />
+<img width="1600" height="1117" alt="image" src="https://github.com/user-attachments/assets/c33b04e6-6209-4147-a110-3c467d081c5f" />
 
 
 **Figure 6:** Load regulation characteristics
